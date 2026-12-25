@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Clauber Rodrigues | QA Engineering" width="100%" />
+  <img src="./assets/banner_v2.svg" alt="Clauber Rodrigues | QA Engineering" width="100%" />
 </div>
 
 <div align="center">
