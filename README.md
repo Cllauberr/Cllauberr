@@ -74,8 +74,8 @@ A Cypress + JavaScript automation project for the ServeRest frontend and API. It
 ### `telemetry --profile`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Cllauberr&show_icons=true&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&ring_color=FF00CC&include_all_commits=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cllauberr&layout=compact&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&langs_count=6" alt="Most used programming languages" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api?username=Cllauberr&show_icons=true&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&ring_color=FF00CC&include_all_commits=true" alt="GitHub profile statistics" />
+  <img width="358" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cllauberr&layout=compact&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&langs_count=4" alt="Most used programming languages" />
 </div>
 
 <div align="center">
