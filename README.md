@@ -50,32 +50,22 @@ I have worked with web and mobile applications, REST APIs, microservices and ban
 | **Delivery & collaboration** | Git, Azure DevOps, CI/CD pipelines, Scrum, Kanban                 |
 | **Quality practices**        | E2E, regression, integration testing, BDD, Gherkin, test strategy |
 
-<img src="./assets/sec-project.svg" alt="Featured project" width="100%" />
+<img src="./assets/sec-project.svg" alt="Featured projects" width="100%" />
 
-### `featured_repository` — ServeRest E2E Automation
+### `featured_repositories`
 
 <div align="center">
-  <a href="https://github.com/Cllauberr/serverest-e2e-cypress">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Cllauberr&repo=serverest-e2e-cypress&theme=tokyonight&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&border_color=00D4AA" alt="ServeRest E2E Cypress repository card" />
-  </a>
+  <a href="https://github.com/Cllauberr/qaber-ai"><img width="400" src="./assets/repo-qaber-ai.svg" alt="qaber-ai: AI assistant that turns user stories into BDD tests. React · TypeScript · FastAPI" /></a>
+  <a href="https://github.com/Cllauberr/Crimo"><img width="400" src="./assets/repo-crimo.svg" alt="Crimo: Real estate CRM with WhatsApp support (in progress). C# / .NET · React · Playwright" /></a>
+  <a href="https://github.com/Cllauberr/saucedemo-test-playwright"><img width="400" src="./assets/repo-saucedemo-test-playwright.svg" alt="saucedemo-test-playwright: E2E and visual regression tests for SauceDemo. Playwright · JavaScript" /></a>
+  <a href="https://github.com/Cllauberr/serverest-e2e-cypress"><img width="400" src="./assets/repo-serverest-e2e-cypress.svg" alt="serverest-e2e-cypress: UI and API tests for the ServeRest store. Cypress · JavaScript" /></a>
 </div>
-
-A Cypress + JavaScript automation project for the ServeRest frontend and API. It demonstrates a Page Object Model structure, reusable custom commands, fixtures and automated scenarios for authentication, user registration, navigation and product operations.
-
-**Project highlights:**
-
-- UI and API test scenarios
-- Page Object Model and centralized page elements
-- Reusable custom commands and test data fixtures
-- Authentication and product workflows
-
-[Explore the repository →](https://github.com/Cllauberr/serverest-e2e-cypress)
 
 ### `telemetry --profile`
 
 <div align="center">
-  <img width="400" src="https://github-readme-stats.vercel.app/api?username=Cllauberr&show_icons=true&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&ring_color=FF00CC&include_all_commits=true" alt="GitHub profile statistics" />
-  <img width="358" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cllauberr&layout=compact&hide_border=true&bg_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF&langs_count=4" alt="Most used programming languages" />
+  <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Cllauberr&theme=tokyonight&bg_color=07071A&border_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF" alt="GitHub profile statistics" />
+  <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Cllauberr&theme=tokyonight&bg_color=07071A&border_color=07071A&title_color=F0C040&text_color=E6E6FF&icon_color=00EEFF" alt="Top languages by repository" />
 </div>
 
 <div align="center">
